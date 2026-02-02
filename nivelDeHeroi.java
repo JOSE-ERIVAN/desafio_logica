@@ -4,7 +4,7 @@ public class nivelDeHeroi {
     public static void main(String[] args) {
 
         String nome = "Florentina de Jesus";
-        int xp = 6500;
+        int xp = 150;
         String nivel;
 
         if (xp <= 1000) {
@@ -40,7 +40,7 @@ public class nivelDeHeroi {
             nivel = "Radiante";
         }
 
-        System.out.println("O Heroina de nome " + nome + " está no nível " + nivel);
+        System.out.println("A Heroina de nome " + nome + " está no nível " + nivel);
 
     }
 }
